@@ -1,0 +1,1 @@
+[2025-11-06 23:18:58] 1 disconnected reason is [WinError 10054] 远程主机强迫关闭了一个现有的连接。
